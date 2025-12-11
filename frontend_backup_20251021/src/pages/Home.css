@@ -1,0 +1,44 @@
+/* ──────────────────────────────────────────────────────────
+   Home-page layout tweaks
+   (works whether you use Tailwind or plain CSS elsewhere)
+   ────────────────────────────────────────────────────────── */
+
+/* centre the whole feed and give it breathing-room */
+main.home {
+  max-width: 64rem;          /* ≈1024 px */
+  margin: 2rem auto 0;
+  padding: 0 1rem;
+}
+
+/* section heading */
+main.home h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;           /* adjust if you prefer Tailwind utilities */
+  font-weight: 600;
+  color: #e5e5e5;            /* light gray on your dark theme */
+}
+
+/* post list → single column with even gaps */
+.home-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;               /* same vertical rhythm as category pages */
+}
+
+/* you can still override individual BlogCard styles if needed */
+/* frontend/src/pages/Home.css */
+.page-wrap {
+  max-width: 860px;      /* centres & narrows column */
+  margin: 2.5rem auto 4rem;
+  padding: 0 1.25rem;
+}
+
+.heading   { margin-bottom: 1.75rem; }
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;           /* space between cards */
+}
+
+.error { color: #e05656; }

@@ -1,0 +1,93 @@
+/* ========  NAV BAR  ======== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.45rem 0.9rem;
+  background: rgba(20, 20, 20, 0.88);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* ========  LOGO LETTERS  ======== */
+.logo {
+  /* remove native button look */
+  appearance: none;      /* Safari / Firefox */
+  -webkit-appearance: none;   /* Safari */
+  background: transparent;
+  border: none;
+  padding: 0;
+
+  /* keep existing cursor / animation rules */
+  cursor: pointer;
+}
+
+.logo-letter {
+  display: inline-block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #fff;
+  animation: wave 1000ms ease-in-out infinite;
+  animation-direction: alternate;
+}
+
+/* keyframes: 0–50 % up/down (0.5 s), 50–100 % flat (0.5 s pause) */
+@keyframes wave {
+  0%   { transform: translateY(0); }
+  25%  { transform: translateY(-6px); }
+  50%  { transform: translateY(0); }
+  100% { transform: translateY(0); }
+}
+
+/* L → R delays */
+.l1 { animation-delay:   0ms; }
+.l2 { animation-delay: 500ms; }
+.l3 { animation-delay: 1000ms; }
+
+/* R → L when parent has .rev */
+.rev .l1 { animation-delay: 1000ms; }
+.rev .l2 { animation-delay:  500ms; }
+.rev .l3 { animation-delay:    0ms; }
+
+/* ========  HAMBURGER  ======== */
+.hamburger {
+  width: 34px;
+  height: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 100;
+}
+.bar {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: #e0e0e0;
+  border-radius: 2px;
+}
+
+/* ========  MOBILE MENU  ======== */
+.mobile-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #1b1b1b;
+  border: 1px solid #333;
+  border-top: none;
+  width: 160px;
+  display: none;
+  flex-direction: column;
+}
+.mobile-menu a {
+  padding: 0.6rem 0.9rem;
+  text-decoration: none;
+  color: #e0e0e0;
+}
+.mobile-menu a:hover { background: #262626; }
+.mobile-menu.open    { display: flex; }
