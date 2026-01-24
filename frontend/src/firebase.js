@@ -6,7 +6,7 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDvpFA6aFHuf1cdcCFIq2nXVKLsbUvIlZE",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "jackbytes-9864b.firebaseapp.com",
   projectId: "jackbytes-9864b",
   storageBucket: "jackbytes-9864b.firebasestorage.app",
